@@ -1,29 +1,3 @@
-/*
-DOCUMENTATION
-
-NAME        :Rajkamal V
-ID          :26012_111
-START DATE  :14/06/2026
-END DATE    :28/07/2026
-SAMPLE INPUT:
------------------------------------
-        Address Book Menu:
-        1. Create contact
-        2. Search contact
-        3. Edit contact
-        4. Delete contact
-        5. List all contacts
-        6. Exit
------------------------------------
-
-Enter your choice: 1
-Enter the name : scarlett
-Enter the phone number : 9876543219
-enter the email id:blackwidow@gmail.com
-
-SAMPLE OUTPUT:
-->Contact created successfully...
-*/
 #include <stdio.h>
 #include "contact.h"
 int main() 
